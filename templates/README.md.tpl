@@ -45,11 +45,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 27/11/2026](https://eplus.dev/daily-tech-brief-27-11-2026) - 2026-11-27 
-- 😺 [Daily Tech Brief — 25/11/2026](https://eplus.dev/daily-tech-brief-25-11-2026) - 2026-11-25 
-- 🗽 [Daily Tech Brief — 23/11/2026](https://eplus.dev/daily-tech-brief-23-11-2026) - 2026-11-23 
-- 🌜 [Daily Tech Brief — 20/11/2026](https://eplus.dev/daily-tech-brief-20-11-2026) - 2026-11-20 
-- 📝 [Daily Tech Brief — 19/11/2026](https://eplus.dev/daily-tech-brief-19-11-2026) - 2026-11-19 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Google Gemini AI Plus, Pro &amp; Ultra: Get Your First Month From Just VND 13,000 With MoMo](https://eplus.dev/google-gemini-ai-plus-pro-ultra-get-your-first-month-from-just-vnd-13-000-with-momo) - 2026-12-02 
+- 😺 [Daily Tech Brief — 02/12/2026](https://eplus.dev/daily-tech-brief-02-12-2026) - 2026-12-02 
+- 🗽 [ChatGPT Plus for $10/Month: Get 50% Cashback with PayPal for 6 Months](https://eplus.dev/chatgpt-plus-for-10-month-get-50-cashback-with-paypal-for-6-months) - 2026-12-02 
+- 🌜 [Daily Tech Brief — 27/11/2026](https://eplus.dev/daily-tech-brief-27-11-2026) - 2026-11-27 
+- 📝 [Daily Tech Brief — 25/11/2026](https://eplus.dev/daily-tech-brief-25-11-2026) - 2026-11-25 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
