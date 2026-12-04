@@ -45,11 +45,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Google AI Ultra 30TB: New Surge MITM Response Rewrite](https://eplus.dev/google-ai-ultra-30tb-new-surge-mitm-response-rewrite) - 2026-12-03 
-- 😺 [Daily Tech Brief — 03/12/2026](https://eplus.dev/daily-tech-brief-03-12-2026) - 2026-12-03 
-- 🗽 [Google Gemini AI Plus, Pro &amp; Ultra: Get Your First Month From Just VND 13,000 With MoMo](https://eplus.dev/google-gemini-ai-plus-pro-ultra-get-your-first-month-from-just-vnd-13-000-with-momo) - 2026-12-02 
-- 🌜 [Daily Tech Brief — 02/12/2026](https://eplus.dev/daily-tech-brief-02-12-2026) - 2026-12-02 
-- 📝 [ChatGPT Plus for $10/Month: Get 50% Cashback with PayPal for 6 Months](https://eplus.dev/chatgpt-plus-for-10-month-get-50-cashback-with-paypal-for-6-months) - 2026-12-02 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
+- 😺 [Daily Tech Brief — 04/12/2026](https://eplus.dev/daily-tech-brief-04-12-2026) - 2026-12-04 
+- 🗽 [How to Change or Create a Google Payments Profile &lpar;2026 Guide&rpar;](https://eplus.dev/how-to-change-or-create-a-google-payments-profile-2026-guide) - 2026-12-04 
+- 🌜 [The Arcade Base Camp December 2026](https://eplus.dev/the-arcade-base-camp-december-2026) - 2026-12-03 
+- 📝 [Google AI Ultra 30TB: New Surge MITM Response Rewrite](https://eplus.dev/google-ai-ultra-30tb-new-surge-mitm-response-rewrite) - 2026-12-03 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
