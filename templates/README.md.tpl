@@ -16,6 +16,8 @@ Javascript, Nodejs, MongoDB, React, Nextjs, AWS, and more.
 
 ## #Metrics
 
+<p align="center"><a href="https://trendshift.io/developers/13899?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-13899" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit | Trendshift" width="250" height="55"/></a></p>
+
 | User accounts | Activity |
 | ------------- | ------------- |
 | ![img/classic.svg](https://metrics.eplus.dev/img/classic.svg) | ![img/activity.svg](https://metrics.eplus.dev/img/activity.svg) |
