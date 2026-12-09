@@ -47,11 +47,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05 
-- 😺 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
-- 🗽 [Daily Tech Brief — 04/12/2026](https://eplus.dev/daily-tech-brief-04-12-2026) - 2026-12-04 
-- 🌜 [How to Change or Create a Google Payments Profile &lpar;2026 Guide&rpar;](https://eplus.dev/how-to-change-or-create-a-google-payments-profile-2026-guide) - 2026-12-04 
-- 📝 [The Arcade Base Camp December 2026](https://eplus.dev/the-arcade-base-camp-december-2026) - 2026-12-03 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09 
+- 😺 [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05 
+- 🗽 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
+- 🌜 [Daily Tech Brief — 04/12/2026](https://eplus.dev/daily-tech-brief-04-12-2026) - 2026-12-04 
+- 📝 [How to Change or Create a Google Payments Profile &lpar;2026 Guide&rpar;](https://eplus.dev/how-to-change-or-create-a-google-payments-profile-2026-guide) - 2026-12-04 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
