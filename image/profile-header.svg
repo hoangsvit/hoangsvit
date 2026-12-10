@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="218" viewBox="0 0 1000 218" role="img" aria-labelledby="title desc">
+<title id="title">David Nguyen</title><desc id="desc">Software engineer and founder of ePlus.DEV</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#0b1220"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".075"/></pattern>
+  <clipPath id="clip"><rect width="1000" height="218" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="218" fill="url(#bg)"/>
+<rect width="1000" height="218" fill="url(#grid)"/>
+<path d="M720 -25L1005 260 M760 -25L1045 260 M800 -25L1085 260" stroke="#818cf8" opacity=".1" stroke-width="1.5"/>
+<g fill="none" stroke="url(#accent)" stroke-width="2" opacity=".75">
+<path d="M875 37L944 77V157L875 197L806 157V77Z"/>
+<path d="M875 59L925 88V146L875 175L825 146V88Z" opacity=".55"/>
+<path d="M875 37V59M944 77L925 88M944 157L925 146M875 197V175M806 157L825 146M806 77L825 88" opacity=".7"/>
+<path d="M853 100L837 117L853 134M897 100L913 117L897 134M882 96L868 138" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="45" y="37" width="3" height="144" rx="1.5" fill="url(#accent)"/>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+<text x="67" y="60" fill="#a5b4fc" font-size="16" font-weight="600" letter-spacing="2">ePlus.DEV / DEVELOPER PROFILE</text>
+<text x="64" y="121" fill="#f8fafc" font-size="55" font-weight="700" letter-spacing="-1.5">David Nguyen</text>
+<text x="67" y="155" fill="#cbd5e1" font-size="23">Software engineer · Founder · Open source builder</text>
+<text x="68" y="181" fill="#94a3b8" font-size="15">Building practical technology with purpose.</text>
+</g>
+</g>
+<rect x=".5" y=".5" width="999" height="217" rx="12" fill="none" stroke="#334155"/>
+</svg>
