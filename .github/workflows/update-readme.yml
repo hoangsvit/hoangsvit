@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: profile-readme
+  group: profile-content-${{ github.ref }}
   cancel-in-progress: false
 
 permissions:
