@@ -1,35 +1,20 @@
+<h1 align="center">Hi there, I'm David Nguyen 👋</h1>
+
+<p align="center"><b>Software Engineer · Founder of <a href="https://eplus.dev">ePlus.DEV</a> · Open Source Developer</b></p>
+
 <p align="center">
-  <a href="https://eplus.dev"><img src="./image/profile-header.svg" width="100%" alt="David Nguyen — Software engineer and founder of ePlus.DEV"></a>
+  <a href="https://trendshift.io/developers/13899"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit | Trendshift" width="250" height="55"></a>
 </p>
 
 <p align="center">
-  <a href="https://eplus.dev">Website</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ePlus-DEV">ePlus.DEV on GitHub</a> &nbsp;·&nbsp;
-  <a href="https://t.me/eplus_news">Community</a>
+  <a href="https://eplus.dev"><img src="https://img.shields.io/badge/Website-ePlus.DEV-0969DA?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
+  <a href="https://github.com/ePlus-DEV"><img src="https://img.shields.io/badge/GitHub-ePlus--DEV-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Organization"></a>
+  <a href="https://t.me/eplus_news"><img src="https://img.shields.io/badge/Telegram-Community-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Community"></a>
 </p>
 
-<p align="center">
-  <a href="https://trendshift.io/developers/13899"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit on Trendshift" width="250" height="55"></a>
-</p>
+## 👨‍💻 About
 
-I build open-source tools, developer platforms, and practical software at **[ePlus.DEV](https://eplus.dev)**. Based in Vietnam, with a focus on making technology simpler and more accessible.
-
-## Selected work
-
-| Project | What it does |
-| :--- | :--- |
-| **[Free Tier Hub](https://github.com/ePlus-DEV/free-tier-hub)** | Discover free cloud services, developer tools, and infrastructure resources. |
-| **[Muse Invite Hub](https://github.com/ePlus-DEV/muse-invite-hub)** | Community-driven invitation code platform. |
-| **[ePlus Radio](https://radio.eplus.dev/)** | Listen to online radio stations while working or relaxing. |
-| **[Blog Post Workflow](https://github.com/ePlus-DEV/blog-post-workflow)** | Keep GitHub READMEs in sync with the latest articles. |
-
-## Browser extensions
-
-| Extension | Purpose |
-| :--- | :--- |
-| [Google Cloud Skills Boost Helper](https://chromewebstore.google.com/detail/google-cloud-skills-boost/lmbhjioadhcoebhgapaidogodllonbgg) | Cloud learning and progress tracking. |
-| [Gmail Alias Toolkit](https://chromewebstore.google.com/detail/gmail-alias-toolkit/cbapjlppdfbnfbopdegobofmfijnlibl) | Create and organize Gmail aliases. |
-| [Sandbox Pay](https://chromewebstore.google.com/detail/sandbox-pay/alpieoifgmjfafonmafjcmjmallgmpie) | PayPal Sandbox and Stripe payment testing. |
+I am deeply passionate about solving problems and applying first-principle thinking, always propelled by a strong sense of purpose and an insatiable appetite for tackling challenges. My expertise lies in various technologies, including PHP, JavaScript, Node.js, MongoDB, React, Next.js, AWS, and more.
 
 ## 🛠️ Tech Stack
 
@@ -67,6 +52,57 @@ I build open-source tools, developer platforms, and practical software at **[ePl
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=black">
 </p>
 
+## 📊 GitHub Metrics
+
+| GitHub overview | Recent activity |
+| :---: | :---: |
+| ![GitHub overview](https://metrics.eplus.dev/img/classic.svg) | ![Recent activity](https://metrics.eplus.dev/img/activity.svg) |
+
+| Languages | Achievements |
+| :---: | :---: |
+| ![Programming languages](https://metrics.eplus.dev/img/languages.svg) | ![Achievements](https://metrics.eplus.dev/img/achievements.compact.svg) |
+
+<details>
+  <summary><b>More statistics — LeetCode & followers</b></summary>
+  <p align="center">
+    <img src="https://metrics.eplus.dev/img/leetcode.svg" width="49%" alt="LeetCode statistics">
+    <img src="https://metrics.eplus.dev/img/people.followers.svg" width="49%" alt="GitHub followers">
+  </p>
+</details>
+
+## 🌟 Featured Projects
+
+| Project | Stars | Description |
+| :--- | :---: | :--- |
+| [Free Tier Hub](https://github.com/ePlus-DEV/free-tier-hub) | ![Stars](https://img.shields.io/github/stars/ePlus-DEV/free-tier-hub?style=flat&amp;logo=github) | Discover free cloud services and developer resources. |
+| [Muse Invite Hub](https://github.com/ePlus-DEV/muse-invite-hub) | ![Stars](https://img.shields.io/github/stars/ePlus-DEV/muse-invite-hub?style=flat&amp;logo=github) | Community-driven invitation platform. |
+| [Blog Post Workflow](https://github.com/ePlus-DEV/blog-post-workflow) | ![Stars](https://img.shields.io/github/stars/ePlus-DEV/blog-post-workflow?style=flat&amp;logo=github) | Automatically sync blog posts to GitHub READMEs. |
+| [ePlus Radio](https://radio.eplus.dev/) | — | Online radio streaming. |
+
+## 🚀 Products
+
+I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), focused on improving developer productivity, testing workflows, and daily web automation.
+
+| Product                                                                                                                                   | Description                                                                                                                                                                                                                                   |
+| ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Google Cloud Skills Boost - Helper](https://chromewebstore.google.com/detail/google-cloud-skills-boost/lmbhjioadhcoebhgapaidogodllonbgg) | A browser extension designed to enhance the Google Cloud Skills Boost learning experience. It helps learners track Arcade points, manage scoreboards, switch between multiple accounts, and access lab solution suggestions more efficiently. |
+| [Gmail Alias Toolkit](https://chromewebstore.google.com/detail/gmail-alias-toolkit/cbapjlppdfbnfbopdegobofmfijnlibl)                      | A productivity tool for generating and managing Gmail aliases using plus addressing. It supports random aliases, custom presets, favorites, alias history, statistics, multi-account management, and local-only storage.                      |
+| [Sandbox Pay](https://chromewebstore.google.com/detail/sandbox-pay/alpieoifgmjfafonmafjcmjmallgmpie)                                      | A developer tool for quickly filling PayPal Sandbox and Stripe test card data. It helps speed up payment testing with generated test cards, Stripe scenarios, PayPal error triggers, auto-fill, and context-menu support.                     |
+
+These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
+
+## 📝 Latest Blog Posts
+
+<!-- BLOG-POST-LIST:START -->
+- [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10
+- [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10
+- [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09
+- [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05
+- [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04
+<!-- BLOG-POST-LIST:END -->
+
+[More articles on ePlus.DEV](https://eplus.dev)
+
 ## 📈 GitHub Trending History
 
 <p align="center">
@@ -80,33 +116,8 @@ I build open-source tools, developer platforms, and practical software at **[ePl
 
 <sub>Source: <a href="https://trendshift.io/developers/13899">Trendshift</a> · Rankings are based on recorded trending entries, not live GitHub rank.</sub>
 
-## GitHub activity
-
-<p align="center">
-  <img src="https://metrics.eplus.dev/img/classic.svg" width="49%" alt="GitHub profile overview">
-  <img src="https://metrics.eplus.dev/img/languages.svg" width="49%" alt="Most used programming languages">
-</p>
-
-<details>
-  <summary>More statistics</summary>
-  <p align="center">
-    <img src="https://metrics.eplus.dev/img/leetcode.svg" width="49%" alt="LeetCode statistics">
-    <img src="https://metrics.eplus.dev/img/people.followers.svg" width="49%" alt="GitHub followers">
-  </p>
-</details>
-
-## Latest articles
-
-<!-- BLOG-POST-LIST:START -->
-- [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10
-- [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10
-- [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09
-- [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05
-- [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04
-<!-- BLOG-POST-LIST:END -->
-
-[Read more on ePlus.DEV](https://eplus.dev)
-
 ---
 
-<p align="center"><sub>Built with curiosity in Vietnam · <a href="https://eplus.dev">ePlus.DEV</a></sub></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hoangsvit&amp;style=flat&amp;color=0969da&amp;label=Profile+views" alt="Profile views">
+</p>
