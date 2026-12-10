@@ -1,59 +1,49 @@
-name: "Cronjob"
+name: Update profile README
 on:
   schedule:
     - cron: '0 8,13,18,21 * * *'
   push:
-    branches:
-      - 'main'
+    branches: [main]
+    paths:
+      - 'templates/README.md.tpl'
+      - '.github/workflows/update-readme.yml'
   workflow_dispatch:
+
+concurrency:
+  group: profile-content-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
 jobs:
-  update-readme-with-blog:
-    name: Update this repo's README with latest blog posts
+  update-readme:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment: 
-      name: production
-    permissions:
-      contents: write
+    environment: production
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Pull in eplus.dev posts
+      - uses: actions/checkout@v4
+      - name: Update blog list in template
         uses: ePlus-DEV/blog-post-workflow@v1
         with:
           retry_count: 2
           feed_list: "https://raw.githubusercontent.com/hoangsvit/eplus.dev/refs/heads/main/data/rss.xml"
-          committer_email: "h250694@gmail.com"
-          commit_message: Get blog posts
           readme_path: ./templates/README.md.tpl
-          rand_seed: "hoangsvit"
+          max_post_count: 5
           date_format: 'UTC: yyyy-mm-dd'
-          template: "- $randomEmoji(💯,🔥,💫,🚀,🌮,📝,🥳,💻,🧰,🏊,🥰,🧐,🤓,😎,🥸,🤩,🤗,🤔,🫣,🤭,🤠,👹,👺,🤡,🤖,🎃,😺,🫶,👍,💪,💄,👀,🧠,🧑‍🏫,👨‍🏫,💂,🧑‍💻,🥷,💃,🕴,💼,🎓,🐻,🐵,🙉,🦄,🦆,🦅,🦍,🦣,🐘,🦒,🦏,🐎,🦩,🐲,🌝,🌜,🌏,🌈,🌊,🎬,🎭,🚀,🚦,⛽️,🗽,🎡,🌋,🌁,💡,🕯,🪜,🧰,⚗️,🔭,🪄,🎊,🎉) [$title]($url) -$date $newline"
-
-  update-weather:
-    permissions: write-all
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v4
-        with:
-          go-version: '1.21.0'
-      - name: Prepare
+          template: '- [$title]($url) — $date$newline'
+          tag_post_pre_newline: 'true'
+          skip_commit: 'true'
+          enable_keepalive: 'false'
+      - name: Generate README and commit changes
         run: |
-          export PATH=$PATH:$(go env GOPATH)/bin
-          mkdir .tmp
-      - name: Collect weathers
-        run: |
-          go install github.com/ePlus-DEV/weather-forecast@v1.0.7
-          weather-forecast update-weather --days=3 --city="Ho Chi Minh City" --weather-api-key="${{ secrets.WEATHER_API_KEY }}" --template-file='templates/weathers.md.tpl' --out-file='.tmp/weathers.md.tpl'
-      - name: Merge templates
-        run: |
-          git pull
-          go install github.com/ePlus-DEV/merge-templates@v1.0.1
-          merge-templates README.md 'templates/README.md.tpl' '.tmp/weathers.md.tpl'
-      - name: Commit
-        run: |
-          git config user.name "David Nguyen"
-          git config user.email h250694@gmail.com
-          git add .
-          git commit -m "update README.md ($(TZ="Asia/Ho_Chi_Minh" date +'%Y-%m-%d %H:%M:%S'))"
-          git push origin main
+          cp templates/README.md.tpl README.md
+          git add README.md templates/README.md.tpl
+          if git diff --cached --quiet; then
+            echo "README unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update profile articles"
+          git push origin HEAD:main

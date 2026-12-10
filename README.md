@@ -1,35 +1,85 @@
-# About
+<h1 align="center">Hi there, I'm David Nguyen 👋</h1>
 
-I'm [David Nguyen!](https://github.com/hoangsvit), founder of [ePlus.DEV](https://eplus.dev)
+<p align="center"><b>Software Engineer · Founder of <a href="https://eplus.dev">ePlus.DEV</a> · Open Source Developer</b></p>
 
-I am deeply passionate about solving problems and applying first-principle thinking, always propelled by a strong sense
-of purpose and an insatiable appetite for tackling challenges. My expertise lies in various technologies, including PHP,
-Javascript, Nodejs, MongoDB, React, Nextjs, AWS, and more.
+<p align="center">
+  <a href="https://trendshift.io/developers/13899"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit | Trendshift" width="250" height="55"></a>
+</p>
+
+<p align="center">
+  <a href="https://eplus.dev"><img src="https://img.shields.io/badge/Website-ePlus.DEV-0969DA?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Website"></a>
+  <a href="https://github.com/ePlus-DEV"><img src="https://img.shields.io/badge/GitHub-ePlus--DEV-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Organization"></a>
+  <a href="https://t.me/eplus_news"><img src="https://img.shields.io/badge/Telegram-Community-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Community"></a>
+</p>
+
+## 👨‍💻 About
+
+I am deeply passionate about solving problems and applying first-principle thinking, always propelled by a strong sense of purpose and an insatiable appetite for tackling challenges. My expertise lies in various technologies, including PHP, JavaScript, Node.js, MongoDB, React, Next.js, AWS, and more.
+
+## 🛠️ Tech Stack
+
+**Languages & Frameworks**
+
+<p>
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
+  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
+  <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&amp;logo=flutter&amp;logoColor=white">
+</p>
+
+**DevOps & Cloud**
+
+<p>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white">
+  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white">
+  <img alt="Google Cloud" src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&amp;logo=googlecloud&amp;logoColor=white">
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white">
+</p>
+
+**Databases & Storage**
+
+<p>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&amp;logo=redis&amp;logoColor=white">
+  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=black">
+</p>
+
+## 📊 GitHub Metrics
+
+| GitHub overview | Recent activity |
+| :---: | :---: |
+| ![GitHub overview](https://metrics.eplus.dev/img/classic.svg) | ![Recent activity](https://metrics.eplus.dev/img/activity.svg) |
+
+| Languages | Achievements |
+| :---: | :---: |
+| ![Programming languages](https://metrics.eplus.dev/img/languages.svg) | ![Achievements](https://metrics.eplus.dev/img/achievements.compact.svg) |
 
 <details>
-  <summary><b>View LeetCode statistics</b></summary>
-
+  <summary><b>More statistics — LeetCode & followers</b></summary>
   <p align="center">
-    <img alt="img/leetcode.svg" src="https://metrics.eplus.dev/img/leetcode.svg">
+    <img src="https://metrics.eplus.dev/img/leetcode.svg" width="49%" alt="LeetCode statistics">
+    <img src="https://metrics.eplus.dev/img/people.followers.svg" width="49%" alt="GitHub followers">
   </p>
 </details>
 
-## #Metrics
+## 🌟 Featured Projects
 
-<p align="center"><a href="https://trendshift.io/developers/13899?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-13899" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit | Trendshift" width="250" height="55"/></a></p>
+| Project | Stars | Description |
+| :--- | :---: | :--- |
+| [Free Tier Hub](https://github.com/ePlus-DEV/free-tier-hub) | ![Stars](https://img.shields.io/github/stars/ePlus-DEV/free-tier-hub?style=flat&amp;logo=github) | Discover free cloud services and developer resources. |
+| [Muse Invite Hub](https://github.com/ePlus-DEV/muse-invite-hub) | ![Stars](https://img.shields.io/github/stars/ePlus-DEV/muse-invite-hub?style=flat&amp;logo=github) | Community-driven invitation platform. |
+| [Blog Post Workflow](https://github.com/ePlus-DEV/blog-post-workflow) | ![Stars](https://img.shields.io/github/stars/ePlus-DEV/blog-post-workflow?style=flat&amp;logo=github) | Automatically sync blog posts to GitHub READMEs. |
+| [ePlus Radio](https://radio.eplus.dev/) | — | Online radio streaming. |
 
-| GitHub overview | Languages |
-| ------------- | ------------- |
-| ![GitHub overview](https://metrics.eplus.dev/img/classic.svg) | ![Programming languages](https://metrics.eplus.dev/img/languages.svg) |
-
-<details>
-  <summary><b>View followers</b></summary>
-  <p align="center">
-    <img alt="GitHub followers" src="https://metrics.eplus.dev/img/people.followers.svg">
-  </p>
-</details>
-
-## #Products
+## 🚀 Products
 
 I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), focused on improving developer productivity, testing workflows, and daily web automation.
 
@@ -41,63 +91,33 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
-## #Blog posts
-- 🧰 [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10 
-- 😺 [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10 
-- 🗽 [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09 
-- 🌜 [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05 
-- 📝 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
+## 📝 Latest Blog Posts
 
-<div align="right">
-  Update by <a target="_blank"
-    href="https://github.com/ePlus-DEV/blog-post-workflow">ePlus-DEV/blog-post-workflow</a>
-</div>
+<!-- BLOG-POST-LIST:START -->
+- [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10
+- [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10
+- [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09
+- [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05
+- [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04
+<!-- BLOG-POST-LIST:END -->
 
-## #Today's Weather Forecast in My Hometown
+[More articles on ePlus.DEV](https://eplus.dev)
 
+## 📈 GitHub Trending History
 
+<p align="center">
+  <a href="https://trendshift.io/developers/13899">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./generated/trendshift-history-dark.svg">
+      <img alt="David Nguyen — GitHub Trending history from Trendshift" src="./generated/trendshift-history.svg" width="100%">
+    </picture>
+  </a>
+</p>
 
-<details>
-  <summary><b>Ho Chi Minh City, Vietnam - 10/12/2026 (<img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="25" /> Patchy rain nearby)</b></summary>
+<sub>Source: <a href="https://trendshift.io/developers/13899">Trendshift</a> · Rankings are based on recorded trending entries, not live GitHub rank.</sub>
 
+---
 
-<table>
-    <tr>
-        <th>Hour</th>
-        <td>00:00</td><td>01:00</td><td>02:00</td><td>03:00</td><td>04:00</td><td>05:00</td><td>06:00</td><td>07:00</td><td>08:00</td><td>09:00</td><td>10:00</td><td>11:00</td><td>12:00</td><td>13:00</td><td>14:00</td><td>15:00</td><td>16:00</td><td>17:00</td><td>18:00</td><td>19:00</td><td>20:00</td><td>21:00</td><td>22:00</td><td>23:00</td>
-    </tr>
-    <tr>
-        <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td>
-    </tr>
-    <tr>
-        <th>Condition</th>
-        <td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td>
-    </tr>
-    <tr>
-        <th>Temperature</th>
-        <td>26.4 °C</td><td>26.2 °C</td><td>26 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>26.2 °C</td><td>27.8 °C</td><td>29.5 °C</td><td>31 °C</td><td>32 °C</td><td>32.9 °C</td><td>33.7 °C</td><td>33.7 °C</td><td>33 °C</td><td>32 °C</td><td>30.6 °C</td><td>29.3 °C</td><td>28.3 °C</td><td>28 °C</td><td>27.7 °C</td><td>27.4 °C</td><td>27.2 °C</td>
-    </tr>
-    <tr>
-        <th>Wind</th>
-        <td>9 kph</td><td>8.6 kph</td><td>8.3 kph</td><td>7.6 kph</td><td>4.7 kph</td><td>5.4 kph</td><td>5.8 kph</td><td>6.1 kph</td><td>7.6 kph</td><td>8.6 kph</td><td>9.4 kph</td><td>9.7 kph</td><td>9.7 kph</td><td>9.4 kph</td><td>7.9 kph</td><td>7.2 kph</td><td>7.9 kph</td><td>9.7 kph</td><td>10.4 kph</td><td>11.2 kph</td><td>10.4 kph</td><td>9.7 kph</td><td>8.3 kph</td><td>7.9 kph</td>
-    </tr>
-</table>
-
-
-<div align="right">
-  Updated at: 2026-12-10T07:19:27Z - by <a target="_blank"
-    href="https://github.com/ePlus-DEV/weather-forecast">ePlus-DEV/weather-forecast</a>
-</div>
-</details>
-
-
-## #Stats
-<div align="center">
-
-[![wakatime](https://wakatime.com/badge/user/e0aaeeb0-6b00-4a68-93a3-146329e5281e.svg)](https://wakatime.com/@e0aaeeb0-6b00-4a68-93a3-146329e5281e) [![eplus.dev badge](https://user-badge.eplus.dev/vietnam/hoangsvit.svg)](https://user-badge.eplus.dev/vietnam/hoangsvit)
-
-![](https://komarev.com/ghpvc/?username=hoangsvit&style=for-the-badge)
-
-[![](https://s11.flagcounter.com/count/1xO8/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_3/labels_1/pageviews_1/flags_1/percent_0/)](https://s11.flagcounter.com/more/1xO8/)
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=hoangsvit&amp;style=flat&amp;color=0969da&amp;label=Profile+views" alt="Profile views">
+</p>

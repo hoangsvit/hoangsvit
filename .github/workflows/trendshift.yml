@@ -1,0 +1,37 @@
+name: Update Trendshift history
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, feat/profile-redesign]
+    paths:
+      - 'scripts/update-trendshift.mjs'
+      - '.github/workflows/trendshift.yml'
+concurrency:
+  group: profile-content-${{ github.ref }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feat/profile-redesign'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Test parser and SVG generation
+        run: node scripts/update-trendshift.mjs --self-test
+      - name: Fetch Trendshift rankings
+        run: node scripts/update-trendshift.mjs
+      - name: Publish changed charts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add generated/trendshift-history.json generated/trendshift-history.svg generated/trendshift-history-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "chore: update Trendshift ranking history"
+          git push origin HEAD:"$GITHUB_REF_NAME"
