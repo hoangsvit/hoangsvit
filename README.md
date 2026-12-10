@@ -1,103 +1,67 @@
-# About
+<p align="center">
+  <a href="https://eplus.dev"><img src="./image/profile-header.svg" width="100%" alt="David Nguyen — Software engineer and founder of ePlus.DEV"></a>
+</p>
 
-I'm [David Nguyen!](https://github.com/hoangsvit), founder of [ePlus.DEV](https://eplus.dev)
+<p align="center">
+  <a href="https://eplus.dev">Website</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ePlus-DEV">ePlus.DEV on GitHub</a> &nbsp;·&nbsp;
+  <a href="https://t.me/eplus_news">Community</a>
+</p>
 
-I am deeply passionate about solving problems and applying first-principle thinking, always propelled by a strong sense
-of purpose and an insatiable appetite for tackling challenges. My expertise lies in various technologies, including PHP,
-Javascript, Nodejs, MongoDB, React, Nextjs, AWS, and more.
+I build open-source tools, developer platforms, and practical software at **[ePlus.DEV](https://eplus.dev)**. Based in Vietnam, with a focus on making technology simpler and more accessible.
+
+## Selected work
+
+| Project | What it does |
+| :--- | :--- |
+| **[Free Tier Hub](https://github.com/ePlus-DEV/free-tier-hub)** | Discover free cloud services, developer tools, and infrastructure resources. |
+| **[Muse Invite Hub](https://github.com/ePlus-DEV/muse-invite-hub)** | Community-driven invitation code platform. |
+| **[ePlus Radio](https://radio.eplus.dev/)** | Listen to online radio stations while working or relaxing. |
+| **[Blog Post Workflow](https://github.com/ePlus-DEV/blog-post-workflow)** | Keep GitHub READMEs in sync with the latest articles. |
+
+## Browser extensions
+
+| Extension | Purpose |
+| :--- | :--- |
+| [Google Cloud Skills Boost Helper](https://chromewebstore.google.com/detail/google-cloud-skills-boost/lmbhjioadhcoebhgapaidogodllonbgg) | Cloud learning and progress tracking. |
+| [Gmail Alias Toolkit](https://chromewebstore.google.com/detail/gmail-alias-toolkit/cbapjlppdfbnfbopdegobofmfijnlibl) | Create and organize Gmail aliases. |
+| [Sandbox Pay](https://chromewebstore.google.com/detail/sandbox-pay/alpieoifgmjfafonmafjcmjmallgmpie) | PayPal Sandbox and Stripe payment testing. |
+
+## Technology
+
+**Languages** — PHP · JavaScript · TypeScript · Go · Python
+
+**Frameworks** — Laravel · React · Next.js · Node.js · Flutter
+
+**Infrastructure & data** — Docker · GitHub Actions · Cloudflare · Google Cloud · PostgreSQL · MongoDB · Redis
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://metrics.eplus.dev/img/classic.svg" width="49%" alt="GitHub profile overview">
+  <img src="https://metrics.eplus.dev/img/languages.svg" width="49%" alt="Most used programming languages">
+</p>
 
 <details>
-  <summary><b>View LeetCode statistics</b></summary>
-
+  <summary>More statistics</summary>
   <p align="center">
-    <img alt="img/leetcode.svg" src="https://metrics.eplus.dev/img/leetcode.svg">
+    <img src="https://metrics.eplus.dev/img/leetcode.svg" width="49%" alt="LeetCode statistics">
+    <img src="https://metrics.eplus.dev/img/people.followers.svg" width="49%" alt="GitHub followers">
   </p>
 </details>
 
-## #Metrics
+## Latest articles
 
-<p align="center"><a href="https://trendshift.io/developers/13899?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-13899" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit | Trendshift" width="250" height="55"/></a></p>
+<!-- BLOG-POST-LIST:START -->
+- [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10
+- [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10
+- [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09
+- [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05
+- [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04
+<!-- BLOG-POST-LIST:END -->
 
-| GitHub overview | Languages |
-| ------------- | ------------- |
-| ![GitHub overview](https://metrics.eplus.dev/img/classic.svg) | ![Programming languages](https://metrics.eplus.dev/img/languages.svg) |
+[Read more on ePlus.DEV](https://eplus.dev)
 
-<details>
-  <summary><b>View followers</b></summary>
-  <p align="center">
-    <img alt="GitHub followers" src="https://metrics.eplus.dev/img/people.followers.svg">
-  </p>
-</details>
+---
 
-## #Products
-
-I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), focused on improving developer productivity, testing workflows, and daily web automation.
-
-| Product                                                                                                                                   | Description                                                                                                                                                                                                                                   |
-| ----------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Google Cloud Skills Boost - Helper](https://chromewebstore.google.com/detail/google-cloud-skills-boost/lmbhjioadhcoebhgapaidogodllonbgg) | A browser extension designed to enhance the Google Cloud Skills Boost learning experience. It helps learners track Arcade points, manage scoreboards, switch between multiple accounts, and access lab solution suggestions more efficiently. |
-| [Gmail Alias Toolkit](https://chromewebstore.google.com/detail/gmail-alias-toolkit/cbapjlppdfbnfbopdegobofmfijnlibl)                      | A productivity tool for generating and managing Gmail aliases using plus addressing. It supports random aliases, custom presets, favorites, alias history, statistics, multi-account management, and local-only storage.                      |
-| [Sandbox Pay](https://chromewebstore.google.com/detail/sandbox-pay/alpieoifgmjfafonmafjcmjmallgmpie)                                      | A developer tool for quickly filling PayPal Sandbox and Stripe test card data. It helps speed up payment testing with generated test cards, Stripe scenarios, PayPal error triggers, auto-fill, and context-menu support.                     |
-
-These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
-
-## #Blog posts
-- 🧰 [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10 
-- 😺 [Daily Tech Brief — 10/12/2026](https://eplus.dev/daily-tech-brief-10-12-2026) - 2026-12-10 
-- 🗽 [Daily Tech Brief — 09/12/2026](https://eplus.dev/daily-tech-brief-09-12-2026) - 2026-12-09 
-- 🌜 [Daily Tech Brief — 05/12/2026](https://eplus.dev/daily-tech-brief-05-12-2026) - 2026-12-05 
-- 📝 [Google AI Ultra 30TB: Plan A Subscription Guide with ePlus AI Toolkit](https://eplus.dev/google-ai-ultra-30tb-plan-a-subscription-guide-with-eplus-ai-toolkit) - 2026-12-04 
-
-<div align="right">
-  Update by <a target="_blank"
-    href="https://github.com/ePlus-DEV/blog-post-workflow">ePlus-DEV/blog-post-workflow</a>
-</div>
-
-## #Today's Weather Forecast in My Hometown
-
-
-
-<details>
-  <summary><b>Ho Chi Minh City, Vietnam - 10/12/2026 (<img src="https://cdn.weatherapi.com/weather/64x64/day/176.png" width="25" /> Patchy rain nearby)</b></summary>
-
-
-<table>
-    <tr>
-        <th>Hour</th>
-        <td>00:00</td><td>01:00</td><td>02:00</td><td>03:00</td><td>04:00</td><td>05:00</td><td>06:00</td><td>07:00</td><td>08:00</td><td>09:00</td><td>10:00</td><td>11:00</td><td>12:00</td><td>13:00</td><td>14:00</td><td>15:00</td><td>16:00</td><td>17:00</td><td>18:00</td><td>19:00</td><td>20:00</td><td>21:00</td><td>22:00</td><td>23:00</td>
-    </tr>
-    <tr>
-        <th>Weather</th>
-        <td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/119.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/113.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/day/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/116.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td><td><img src="https://cdn.weatherapi.com/weather/64x64/night/176.png"></img></td>
-    </tr>
-    <tr>
-        <th>Condition</th>
-        <td width="200px">Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Sunny</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Partly Cloudy</td><td width="200px">Partly Cloudy</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td><td width="200px">Patchy rain nearby</td>
-    </tr>
-    <tr>
-        <th>Temperature</th>
-        <td>26.4 °C</td><td>26.2 °C</td><td>26 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>25.7 °C</td><td>26.2 °C</td><td>27.8 °C</td><td>29.5 °C</td><td>31 °C</td><td>32 °C</td><td>32.9 °C</td><td>33.7 °C</td><td>33.7 °C</td><td>33 °C</td><td>32 °C</td><td>30.6 °C</td><td>29.3 °C</td><td>28.3 °C</td><td>28 °C</td><td>27.7 °C</td><td>27.4 °C</td><td>27.2 °C</td>
-    </tr>
-    <tr>
-        <th>Wind</th>
-        <td>9 kph</td><td>8.6 kph</td><td>8.3 kph</td><td>7.6 kph</td><td>4.7 kph</td><td>5.4 kph</td><td>5.8 kph</td><td>6.1 kph</td><td>7.6 kph</td><td>8.6 kph</td><td>9.4 kph</td><td>9.7 kph</td><td>9.7 kph</td><td>9.4 kph</td><td>7.9 kph</td><td>7.2 kph</td><td>7.9 kph</td><td>9.7 kph</td><td>10.4 kph</td><td>11.2 kph</td><td>10.4 kph</td><td>9.7 kph</td><td>8.3 kph</td><td>7.9 kph</td>
-    </tr>
-</table>
-
-
-<div align="right">
-  Updated at: 2026-12-10T07:19:27Z - by <a target="_blank"
-    href="https://github.com/ePlus-DEV/weather-forecast">ePlus-DEV/weather-forecast</a>
-</div>
-</details>
-
-
-## #Stats
-<div align="center">
-
-[![wakatime](https://wakatime.com/badge/user/e0aaeeb0-6b00-4a68-93a3-146329e5281e.svg)](https://wakatime.com/@e0aaeeb0-6b00-4a68-93a3-146329e5281e) [![eplus.dev badge](https://user-badge.eplus.dev/vietnam/hoangsvit.svg)](https://user-badge.eplus.dev/vietnam/hoangsvit)
-
-![](https://komarev.com/ghpvc/?username=hoangsvit&style=for-the-badge)
-
-[![](https://s11.flagcounter.com/count/1xO8/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_3/labels_1/pageviews_1/flags_1/percent_0/)](https://s11.flagcounter.com/more/1xO8/)
-</div>
+<p align="center"><sub>Built with curiosity in Vietnam · <a href="https://eplus.dev">ePlus.DEV</a></sub></p>
