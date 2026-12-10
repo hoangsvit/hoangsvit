@@ -18,20 +18,15 @@ Javascript, Nodejs, MongoDB, React, Nextjs, AWS, and more.
 
 <p align="center"><a href="https://trendshift.io/developers/13899?utm_source=developer-badge&amp;utm_medium=badge&amp;utm_campaign=badge-developer-13899" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/developers/13899" alt="hoangsvit | Trendshift" width="250" height="55"/></a></p>
 
-| User accounts | Activity |
+| GitHub overview | Languages |
 | ------------- | ------------- |
-| ![img/classic.svg](https://metrics.eplus.dev/img/classic.svg) | ![img/activity.svg](https://metrics.eplus.dev/img/activity.svg) |
+| ![GitHub overview](https://metrics.eplus.dev/img/classic.svg) | ![Programming languages](https://metrics.eplus.dev/img/languages.svg) |
 
 <details>
-  <summary><b>View more</b></summary>
-
-  | Wakatime | Languages |
-  | ------------- | ------------- |
-  | ![img/wakatime.svg](https://metrics.eplus.dev/img/wakatime.svg) | ![img/languages.svg](https://metrics.eplus.dev/img/languages.svg) |
-
-  | Achievements | Followers |
-  | ------------- | ------------- |
-  | ![img/achievements.compact.svg](https://metrics.eplus.dev/img/achievements.compact.svg) | ![img/people.followers.svg](https://metrics.eplus.dev/img/people.followers.svg) |
+  <summary><b>View followers</b></summary>
+  <p align="center">
+    <img alt="GitHub followers" src="https://metrics.eplus.dev/img/people.followers.svg">
+  </p>
 </details>
 
 ## #Products
