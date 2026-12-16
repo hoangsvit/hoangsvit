@@ -42,11 +42,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 15/12/2026](https://eplus.dev/daily-tech-brief-15-12-2026) - 2026-12-15 
-- 😺 [How to Claim Up to $840 in Free ChatGPT Business Credits](https://eplus.dev/how-to-claim-up-to-840-in-free-chatgpt-business-credits) - 2026-12-14 
-- 🗽 [Daily Tech Brief — 14/12/2026](https://eplus.dev/daily-tech-brief-14-12-2026) - 2026-12-14 
-- 🌜 [How to Check Your Google Account Country and Why It Matters for Google AI Subscriptions](https://eplus.dev/how-to-check-your-google-account-country-and-why-it-matters-for-google-ai-subscriptions) - 2026-12-10 
-- 📝 [Google AI Pro Student Offer: A Complete 4-Step Verification Guide](https://eplus.dev/google-ai-pro-student-offer-a-complete-4-step-verification-guide) - 2026-12-10 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 16/12/2026](https://eplus.dev/daily-tech-brief-16-12-2026) - 2026-12-16 
+- 😺 [Daily Tech Brief — 15/12/2026](https://eplus.dev/daily-tech-brief-15-12-2026) - 2026-12-15 
+- 🗽 [How to Claim Up to $840 in Free ChatGPT Business Credits](https://eplus.dev/how-to-claim-up-to-840-in-free-chatgpt-business-credits) - 2026-12-14 
+- 🌜 [Daily Tech Brief — 14/12/2026](https://eplus.dev/daily-tech-brief-14-12-2026) - 2026-12-14 
+- 📝 [How to Check Your Google Account Country and Why It Matters for Google AI Subscriptions](https://eplus.dev/how-to-check-your-google-account-country-and-why-it-matters-for-google-ai-subscriptions) - 2026-12-10 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
