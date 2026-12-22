@@ -42,11 +42,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 21/12/2026](https://eplus.dev/daily-tech-brief-21-12-2026) - 2026-12-21 
-- 😺 [Daily Tech Brief — 20/12/2026](https://eplus.dev/daily-tech-brief-20-12-2026) - 2026-12-20 
-- 🗽 [Daily Tech Brief — 19/12/2026](https://eplus.dev/daily-tech-brief-19-12-2026) - 2026-12-19 
-- 🌜 [Daily Tech Brief — 18/12/2026](https://eplus.dev/daily-tech-brief-18-12-2026) - 2026-12-18 
-- 📝 [Daily Tech Brief — 17/12/2026](https://eplus.dev/daily-tech-brief-17-12-2026-nextjs-security-workers-udp-raven-1) - 2026-12-17 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 22/12/2026](https://eplus.dev/daily-tech-brief-22-12-2026) - 2026-12-22 
+- 😺 [Daily Tech Brief — 21/12/2026](https://eplus.dev/daily-tech-brief-21-12-2026) - 2026-12-21 
+- 🗽 [Daily Tech Brief — 20/12/2026](https://eplus.dev/daily-tech-brief-20-12-2026) - 2026-12-20 
+- 🌜 [Daily Tech Brief — 19/12/2026](https://eplus.dev/daily-tech-brief-19-12-2026) - 2026-12-19 
+- 📝 [Daily Tech Brief — 18/12/2026](https://eplus.dev/daily-tech-brief-18-12-2026) - 2026-12-18 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
