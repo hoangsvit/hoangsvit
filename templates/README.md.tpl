@@ -42,11 +42,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 23/12/2026](https://eplus.dev/daily-tech-brief-23-12-2026) - 2026-12-23 
-- 😺 [Daily Tech Brief — 22/12/2026](https://eplus.dev/daily-tech-brief-22-12-2026) - 2026-12-22 
-- 🗽 [Daily Tech Brief — 21/12/2026](https://eplus.dev/daily-tech-brief-21-12-2026) - 2026-12-21 
-- 🌜 [Daily Tech Brief — 20/12/2026](https://eplus.dev/daily-tech-brief-20-12-2026) - 2026-12-20 
-- 📝 [Daily Tech Brief — 19/12/2026](https://eplus.dev/daily-tech-brief-19-12-2026) - 2026-12-19 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Chuyện gì đang xảy ra với hệ thống ngân hàng toàn cầu vào cuối năm 2026?](https://eplus.dev/chuyen-gi-dang-xay-ra-voi-he-thong-ngan-hang-toan-cau-vao-cuoi-nam-2026) - 2026-12-24 
+- 😺 [MoMo Honeypot: Bẫy an ninh mạng hay sự cố rò rỉ dữ liệu?](https://eplus.dev/momo-honeypot-bay-an-ninh-mang-hay-su-co-ro-ri-du-lieu) - 2026-12-24 
+- 🗽 [Daily Tech Brief — 24/12/2026](https://eplus.dev/daily-tech-brief-24-12-2026) - 2026-12-24 
+- 🌜 [Daily Tech Brief — 23/12/2026](https://eplus.dev/daily-tech-brief-23-12-2026) - 2026-12-23 
+- 📝 [Daily Tech Brief — 22/12/2026](https://eplus.dev/daily-tech-brief-22-12-2026) - 2026-12-22 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
