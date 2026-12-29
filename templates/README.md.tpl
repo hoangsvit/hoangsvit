@@ -42,11 +42,11 @@ I also built practical browser extensions under [ePlus.DEV](https://eplus.dev), 
 These products reflect my approach to building tools: small, focused, privacy-conscious, and designed to solve real problems I encounter as a developer.
 
 ## #Blog posts
-<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 28/12/2026](https://eplus.dev/daily-tech-brief-28-12-2026) - 2026-12-28 
-- 😺 [Daily Tech Brief — 27/12/2026](https://eplus.dev/daily-tech-brief-27-12-2026) - 2026-12-27 
-- 🗽 [Daily Tech Brief — 26/12/2026](https://eplus.dev/daily-tech-brief-26-12-2026) - 2026-12-26 
-- 🌜 [Daily Tech Brief — 25/12/2026](https://eplus.dev/daily-tech-brief-25-12-2026) - 2026-12-25 
-- 📝 [Chuyện gì đang xảy ra với hệ thống ngân hàng toàn cầu vào cuối năm 2026?](https://eplus.dev/chuyen-gi-dang-xay-ra-voi-he-thong-ngan-hang-toan-cau-vao-cuoi-nam-2026) - 2026-12-24 
+<!-- BLOG-POST-LIST:START -->- 🧰 [Daily Tech Brief — 29/12/2026](https://eplus.dev/daily-tech-brief-29-12-2026) - 2026-12-29 
+- 😺 [Daily Tech Brief — 28/12/2026](https://eplus.dev/daily-tech-brief-28-12-2026) - 2026-12-28 
+- 🗽 [Daily Tech Brief — 27/12/2026](https://eplus.dev/daily-tech-brief-27-12-2026) - 2026-12-27 
+- 🌜 [Daily Tech Brief — 26/12/2026](https://eplus.dev/daily-tech-brief-26-12-2026) - 2026-12-26 
+- 📝 [Daily Tech Brief — 25/12/2026](https://eplus.dev/daily-tech-brief-25-12-2026) - 2026-12-25 
 <!-- BLOG-POST-LIST:END -->
 <div align="right">
   Update by <a target="_blank"
